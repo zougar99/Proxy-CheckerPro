@@ -1,0 +1,11 @@
+{
+  "proxy_file": "C:/Users/werlist99/Downloads/AyuGram Desktop/HTTP.txt",
+  "test_url": "https://httpbin.org/ip",
+  "timeout": 15.0,
+  "workers": 25,
+  "dedupe": true,
+  "insecure": true,
+  "do_geo": true,
+  "plain_out": true,
+  "auto_save": true
+}
